@@ -70,7 +70,7 @@ const pairs = [
 
 const site = 'https://skills.victorsaly.com';
 const description =
-  'Turns the Mermaid in your Markdown into diagrams that look planned, in your own colours, that readers can step through: flowcharts, state diagrams and sequence diagrams. For Claude Code, Codex, Cursor or any agent.';
+  'Turns the Mermaid in your Markdown into diagrams that look planned, in your own colours, that readers can step through. Not a theme: it moves the boxes. For Claude Code, Codex, Cursor or any agent.';
 // What search engines are told: only what the page shows. Free, MIT, source on GitHub; no ratings, no counts.
 const data = [
   {
@@ -82,7 +82,7 @@ const data = [
     image: `${site}/og/merlive.png`,
     applicationCategory: 'DeveloperApplication',
     applicationSubCategory: 'Agent Skill',
-    softwareVersion: example.version,
+    softwareVersion: example.latest,
     softwareRequirements: 'Node.js 22, a coding agent that reads Agent Skills',
     license: 'https://opensource.org/licenses/MIT',
     isAccessibleForFree: true,
@@ -120,7 +120,7 @@ const data = [
     <p class="meta">
       <span class="pill"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="2.5"></circle><circle cx="6" cy="18" r="2.5"></circle><circle cx="18" cy="18" r="2.5"></circle><path d="M6 8.5v7"></path><path d="M18 15.5V9a3 3 0 0 0-3-3h-4"></path><path d="m13 3.5-2.5 2.5 2.5 2.5"></path></svg>Open</span>
       <span><b>victorsaly</b> wants to merge <code>merlive</code> into <code>your-agent</code></span>
-      <span class="state">{example.version}</span>
+      <span class="state">{example.latest}</span>
     </p>
     <p class="lede">
       <b>Mermaid is the easy way to write a diagram and an odd way to look at one.</b> Your agent keeps your Mermaid
@@ -129,14 +129,15 @@ const data = [
     <div class="cta">
       <InstallLine command={skill.install} label="Install Merlive" />
       <p class="works">
-        For any agent that reads Agent Skills: Claude Code, Codex, Cursor, OpenCode. <a href={skill.repo}>Read the source</a>
+        For any agent that reads Agent Skills: Claude Code, Codex, Cursor, OpenCode.
+        <a href={`${example.site}/try`}>Try it with your own Mermaid</a>, <a href={`${example.site}/library`}>see every sample drawn both ways</a>, or <a href={`${example.site}/docs`}>read the docs</a>.
       </p>
     </div>
   </section>
 
   <nav class="tabs wrap" aria-label="On this page">
     <a href="#conversation" class="on">Conversation</a>
-    <a href="#files">Files changed <span class="count">8</span></a>
+    <a href="#files">Files changed <span class="count">10</span></a>
     <a href="#merge">Merge</a>
   </nav>
 
@@ -217,7 +218,7 @@ const data = [
   </section>
 
   <section id="files" class="files wrap" aria-labelledby="files-title">
-    <h2 id="files-title" class="files-title">Files changed <span class="count">8</span></h2>
+    <h2 id="files-title" class="files-title">Files changed <span class="count">10</span></h2>
 
     <article class="hunk" aria-labelledby="h-odd">
       <header class="hunk-head">
@@ -238,17 +239,53 @@ const data = [
       </div>
     </article>
 
-    <article class="hunk" aria-labelledby="h-kinds">
+    <article class="hunk" aria-labelledby="h-theme">
       <header class="hunk-head">
-        <h3 id="h-kinds">Flowcharts, state diagrams, sequence diagrams</h3>
-        <code>@@ flowchart, stateDiagram-v2, sequenceDiagram @@</code>
+        <h3 id="h-theme">Why not a theme</h3>
+        <code>@@ theme: forest @@</code>
       </header>
       <div class="hunk-body">
         <ul class="adds">
-          <li>A flowchart and a state diagram are boxes and links, so both are placed by the same rules.</li>
+          <li class="del"><span class="visually-hidden">Removed: </span>A theme changes what a diagram is coloured with. What is wrong is where things are, and no theme moves a box.</li>
+          <li class="del"><span class="visually-hidden">Removed: </span>A theme is colours you set by hand, a variable at a time, or a palette somebody else chose.</li>
+          <li><span class="visually-hidden">Added: </span>Merlive places: the main path, one size of box, lines round boxes. Eight rules, checked before anything is written.</li>
+          <li><span class="visually-hidden">Added: </span>It has no themes of its own to pick from either. It reads the colours of the site your diagrams sit on, and makes the rest from those.</li>
+          <li><span class="visually-hidden">Added: </span>Two rules hold those colours to account, which no theme does: words can be read, and kinds of box told apart, also without red and green.</li>
+          <li><span class="visually-hidden">Added: </span>Change Mermaid's theme yourself and watch every box stay where it was. <a href={`${example.site}/try`}>Try it</a>, or <a href={`${example.site}/docs/why`}>read why</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="hunk" aria-labelledby="h-others">
+      <header class="hunk-head">
+        <h3 id="h-others">Beside the other ways to a better diagram</h3>
+        <code>@@ the diagrams are already in Mermaid, and stay there @@</code>
+      </header>
+      <div class="hunk-body">
+        <ul class="adds">
+          <li class="del"><span class="visually-hidden">Instead of: </span>Mermaid's own layout places any graph soundly, and gives you no say: no main path, and no rule to hold it to.</li>
+          <li class="del"><span class="visually-hidden">Instead of: </span>Another renderer for Mermaid gives a cleaner drawing in one of its themes, not in your site's design.</li>
+          <li class="del"><span class="visually-hidden">Instead of: </span>Another diagram language means writing every diagram again, in something GitHub does not draw.</li>
+          <li class="del"><span class="visually-hidden">Instead of: </span>A drawing tool means placing every box by hand, and again whenever the diagram changes.</li>
+          <li><span class="visually-hidden">Added: </span>Your Mermaid stays the source, unchanged. It still renders on GitHub and everywhere else Mermaid does.</li>
+          <li><span class="visually-hidden">Added: </span>Placement is by named rule, nothing is configured by hand, and the colours are yours, checked before anything is drawn in them.</li>
+          <li><span class="visually-hidden">Added: </span>It says what it borrowed and from where. <a href={`${example.site}/docs/why`}>The comparison in full</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="hunk" aria-labelledby="h-kinds">
+      <header class="hunk-head">
+        <h3 id="h-kinds">Thirteen kinds of diagram</h3>
+        <code>@@ flowchart, stateDiagram-v2, classDiagram, erDiagram, sequenceDiagram … @@</code>
+      </header>
+      <div class="hunk-body">
+        <ul class="adds">
+          <li>Flowcharts, state, class, entity, requirement, C4, architecture and block diagrams, mindmaps, kanban boards, timelines and packets are boxes and links, so all are placed by the same rules.</li>
           <li>A sequence diagram has rules of its own: participants an even step apart, one message to a row, words off every lifeline. <a href={`${skill.repo}/blob/main/docs/SEQUENCE.md`}>Read them</a></li>
           <li>A sequence page goes through the messages one at a time. Nothing moves until the reader asks.</li>
           <li>Every other kind in the same file is left exactly as you wrote it, and Merlive names each one it leaves.</li>
+          <li>Every feature of every kind is drawn twice, by Mermaid and by Merlive, to look at side by side. <a href={`${example.site}/library`}>Look through the library</a></li>
         </ul>
       </div>
     </article>
@@ -260,7 +297,7 @@ const data = [
       </header>
       <div class="hunk-body">
         <ul class="adds">
-          <li>Seven rules for placement and two for colour run before a flowchart or a state diagram is written. A sequence diagram has seven of its own. <a href={`${skill.repo}/blob/main/docs/PLACEMENT.md`}>Read the rules</a></li>
+          <li>Eight rules for placement and two for colour run before a diagram of boxes and links is written. A sequence diagram has seven of its own. <a href={`${skill.repo}/blob/main/docs/PLACEMENT.md`}>Read the rules</a></li>
           <li>A diagram that breaks one is not written. The message names the rule, where it broke, and what to change in the Mermaid.</li>
           <li><code>--check</code> says what would be drawn and writes nothing.</li>
           <li>The rules are Merlive's. A design cannot switch them off.</li>
@@ -333,13 +370,13 @@ const data = [
     <article class="hunk" aria-labelledby="h-not-yet">
       <header class="hunk-head">
         <h3 id="h-not-yet">What it does not do yet</h3>
-        <code>@@ {example.version} @@</code>
+        <code>@@ {example.latest} @@</code>
       </header>
       <div class="hunk-body">
         <ul class="adds">
-          <li class="del"><span class="visually-hidden">Not yet: </span>Class diagrams, timelines, charts and the other kinds. They are left as Mermaid.</li>
+          <li class="del"><span class="visually-hidden">Not yet: </span>Gantt charts, pie charts, git graphs and the other charts. They are left as Mermaid, and named.</li>
           <li class="del"><span class="visually-hidden">Not yet: </span>Not every part of a diagram is read. What is drawn and what is not is listed feature by feature, for each kind, and the tests hold that list to the code. <a href={`${skill.repo}/blob/main/docs/COVERAGE.md`}>Read the list</a></li>
-          <li class="del"><span class="visually-hidden">Not yet: </span>A long flow written left to right can come out wider than a screen. Merlive says so when it does.</li>
+          <li class="del"><span class="visually-hidden">Not yet: </span>Pan, zoom and search, for a diagram of more than about twenty boxes.</li>
         </ul>
       </div>
     </article>
