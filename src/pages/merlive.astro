@@ -26,9 +26,9 @@ const pairs = [
     name: 'Purchase order approval',
     counts: `A flowchart: ${example.boxes} boxes, ${example.links} links`,
     mermaid: {
-      w: 415,
-      h: 921,
-      alt: 'Mermaid’s own drawing of a purchase order approval flow: the boxes drift left and right down the page, the two decisions are diamonds much larger than the boxes round them, and curved lines sweep back up to Validate order and across to Revise order.',
+      w: 373,
+      h: 986,
+      alt: 'Mermaid’s own drawing of a purchase order approval flow: the boxes drift left and right down the page, the two decisions are diamonds much larger than the boxes round them, and the line from Revise order climbs the whole height of the diagram back to Validate order.',
     },
     merlive: {
       w: 376,
@@ -41,9 +41,9 @@ const pairs = [
     name: 'The states of an order',
     counts: `A state diagram: ${example.state.boxes} boxes, ${example.state.links} links`,
     mermaid: {
-      w: 157,
-      h: 412,
-      alt: 'Mermaid’s own drawing of an order’s states: a black dot, then Draft, Submitted and Approved in small boxes of three sizes, with two curved lines between Draft and Submitted whose words, submit and send back, sit across them.',
+      w: 158,
+      h: 437,
+      alt: 'Mermaid’s own drawing of an order’s states: a black dot, then Draft, Submitted and Approved in boxes, with two lines between Draft and Submitted that each step sideways, and the words submit and send back sitting across them.',
     },
     merlive: {
       w: 286,
@@ -57,13 +57,13 @@ const pairs = [
     counts: `A sequence diagram: ${example.sequence.participants} participants, ${example.sequence.messages} messages`,
     mermaid: {
       w: 650,
-      h: 347,
-      alt: 'Mermaid’s own drawing of four messages between Buyer, ERP and Supplier: each name in a large box at the top and again at the foot, with the messages between solid lines.',
+      h: 403,
+      alt: 'Mermaid’s own drawing of four messages between Buyer, ERP and Supplier: each name in a large box at the top and again at the foot, one pink, one green, one orange, with the messages between solid lines.',
     },
     merlive: {
       w: 440,
-      h: 298,
-      alt: 'Merlive’s drawing of the same four messages: Buyer, ERP and Supplier once, at the top, an even step apart, with each message on a row of its own and its words above the line, off every lifeline.',
+      h: 338,
+      alt: 'Merlive’s drawing of the same four messages: Buyer, ERP and Supplier at the top and again at the foot, an even step apart, in this site’s own white and grey, with each message on a row of its own and its words above the line, off every lifeline.',
     },
   },
 ];
@@ -130,7 +130,7 @@ const data = [
       <InstallLine command={skill.install} label="Install Merlive" />
       <p class="works">
         For any agent that reads Agent Skills: Claude Code, Codex, Cursor, OpenCode.
-        <a href={`${example.site}/try`}>Try it with your own Mermaid</a>, <a href={`${example.site}/library`}>see every sample drawn both ways</a>, or <a href={`${example.site}/docs`}>read the docs</a>.
+        <a href={`${example.site}/try`}>Try it with your own Mermaid</a>, <a href={`${example.site}/library`}>explore the sample library</a>, or <a href={`${example.site}/docs`}>read the docs</a>.
       </p>
     </div>
   </section>
@@ -189,9 +189,9 @@ const data = [
         <ul class="notes">
           <li>The main path, from Submit order to Order placed, runs in one straight line</li>
           <li>Every box is the same size, and a decision is still a rhombus, no bigger than the boxes round it</li>
-          <li>The ways back to Revise order turn at right angles and go round the boxes</li>
+          <li>The ways back to Revise order go round one side, each with a place of its own to arrive at, and their words sit beside them</li>
           <li>The state diagram is placed by the same rules: its path straight, the way back to Draft round one side, each line's words beside it</li>
-          <li>The sequence diagram names each participant once, an even step apart, with each message's words off every lifeline</li>
+          <li>The sequence diagram is the closest of the three: Mermaid draws it well. Merlive's is in this site's own colours, not Mermaid's, and its page goes through the messages one at a time</li>
         </ul>
         <p class="md-sub">Before: Mermaid {example.mermaid}, as it comes. After: Merlive {example.version}, in colours it read from this site. Each block is the same on both sides, and nobody edited one. Open a picture for its full size.</p>
       </div>
@@ -285,7 +285,7 @@ const data = [
           <li>A sequence diagram has rules of its own: participants an even step apart, one message to a row, words off every lifeline. <a href={`${skill.repo}/blob/main/docs/SEQUENCE.md`}>Read them</a></li>
           <li>A sequence page goes through the messages one at a time. Nothing moves until the reader asks.</li>
           <li>Every other kind in the same file is left exactly as you wrote it, and Merlive names each one it leaves.</li>
-          <li>Every feature of every kind is drawn twice, by Mermaid and by Merlive, to look at side by side. <a href={`${example.site}/library`}>Look through the library</a></li>
+          <li>A sample of every feature of every kind, drawn by Mermaid and by Merlive where each can draw it, to look at side by side. <a href={`${example.site}/library`}>Look through the library</a></li>
         </ul>
       </div>
     </article>

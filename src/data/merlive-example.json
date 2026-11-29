@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
+  "version": "0.6.0",
   "released": false,
-  "commit": "affce21",
-  "mermaid": "11.16.1",
-  "drawn": "2026-11-25",
+  "commit": "main",
+  "mermaid": "12.4.0",
+  "drawn": "2026-11-29",
   "boxes": 8,
   "links": 9,
   "steps": 5,
@@ -23,6 +23,6 @@
     "participants": 3,
     "messages": 4
   },
-  "latest": "0.5.9",
+  "latest": "0.6.0",
   "site": "https://merlive.victorsaly.com"
 }
