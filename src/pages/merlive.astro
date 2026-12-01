@@ -53,17 +53,17 @@ const pairs = [
   },
   {
     folder: 'sequence',
-    name: 'Raising an order',
+    name: 'An order, start to finish',
     counts: `A sequence diagram: ${example.sequence.participants} participants, ${example.sequence.messages} messages`,
     mermaid: {
-      w: 650,
-      h: 403,
-      alt: 'Mermaid’s own drawing of four messages between Buyer, ERP and Supplier: each name in a large box at the top and again at the foot, one pink, one green, one orange, with the messages between solid lines.',
+      w: 784,
+      h: 749,
+      alt: 'Mermaid’s own drawing of nine messages between Buyer, ERP, Warehouse and Supplier, each in a box of its own colour: the words Check the budget lie on ERP’s own line, Where is my order now? and On the van have ERP’s line through them, and Out of stock is written over the warehouse’s line.',
     },
     merlive: {
-      w: 440,
-      h: 338,
-      alt: 'Merlive’s drawing of the same four messages: Buyer, ERP and Supplier at the top and again at the foot, an even step apart, in this site’s own white and grey, with each message on a row of its own and its words above the line, off every lifeline.',
+      w: 728,
+      h: 687,
+      alt: 'Merlive’s drawing of the same nine messages, in this site’s white and grey: participants an even step apart, every message’s words beside its sender and clear of every lifeline, and In stock and Out of stock each on a row of their own inside the frame.',
     },
   },
 ];
@@ -145,7 +145,7 @@ const data = [
     <h2 id="conversation-title" class="visually-hidden">What Merlive draws from Mermaid</h2>
     <div class="comment">
       <p class="comment-head">
-        <span class="who"><MerliveMark size={16} /><span><b>Merlive</b> drew these from its own example, <a class="nowrap" href={source}>order-approval.md</a>, and from <a class="nowrap" href={`${at}/corpus/kinds/state.mmd`}>a state diagram</a> and <a class="nowrap" href={`${at}/corpus/kinds/sequence.mmd`}>a sequence diagram</a> it is tested on</span></span>
+        <span class="who"><MerliveMark size={16} /><span><b>Merlive</b> drew these from its own example, <a class="nowrap" href={source}>order-approval.md</a>, and from <a class="nowrap" href={`${at}/corpus/kinds/state.mmd`}>a state diagram</a> and <a class="nowrap" href={`${at}/corpus/sequence/seq-whole.mmd`}>a sequence diagram</a> it is tested on</span></span>
       </p>
       <div class="comment-body">
         <div class="md-row">
@@ -191,7 +191,7 @@ const data = [
           <li>Every box is the same size, and a decision is still a rhombus, no bigger than the boxes round it</li>
           <li>The ways back to Revise order go round one side, each with a place of its own to arrive at, and their words sit beside them</li>
           <li>The state diagram is placed by the same rules: its path straight, the way back to Draft round one side, each line's words beside it</li>
-          <li>The sequence diagram is the closest of the three: Mermaid draws it well. Merlive's is in this site's own colours, not Mermaid's, and its page goes through the messages one at a time</li>
+          <li>The sequence diagram is the closest of the three: Mermaid draws it well, each participant in a colour of its own. It writes a message across the lifelines it passes; Merlive keeps every word clear of every line, and its page goes through the messages one at a time</li>
         </ul>
         <p class="md-sub">Before: Mermaid {example.mermaid}, as it comes. After: Merlive {example.version}, in colours it read from this site. Each block is the same on both sides, and nobody edited one. Open a picture for its full size.</p>
       </div>

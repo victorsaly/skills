@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.2",
   "released": false,
   "commit": "main",
   "mermaid": "12.4.0",
-  "drawn": "2026-11-29",
+  "drawn": "2026-11-30",
   "boxes": 8,
   "links": 9,
   "steps": 5,
@@ -20,9 +20,9 @@
     "links": 5
   },
   "sequence": {
-    "participants": 3,
-    "messages": 4
+    "participants": 4,
+    "messages": 9
   },
-  "latest": "0.6.0",
+  "latest": "0.6.2",
   "site": "https://merlive.victorsaly.com"
 }
