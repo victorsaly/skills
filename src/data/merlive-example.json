@@ -1,5 +1,5 @@
 {
-  "version": "0.6.7",
+  "version": "0.6.9",
   "released": false,
   "commit": "main",
   "mermaid": "12.4.0",
@@ -23,6 +23,6 @@
     "participants": 4,
     "messages": 9
   },
-  "latest": "0.6.7",
+  "latest": "0.6.9",
   "site": "https://merlive.victorsaly.com"
 }
